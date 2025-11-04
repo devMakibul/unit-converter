@@ -10,7 +10,9 @@ public class UnitConverter {
         System.out.println("Unit Converter");
         System.out.println("1. Kilometers to Miles");
         System.out.println("2. Miles to Kilometers");
-        System.out.print("Choose conversion (1 or 2): ");
+        System.out.println("3. Celsius to Fahrenheit");
+        System.out.println("4. Fahrenheit to Celsius");
+        System.out.print("Choose conversion (1, 2, 3, or 4): ");
         int choice = scanner.nextInt();
 
         System.out.print("Enter value: ");
@@ -22,10 +24,16 @@ public class UnitConverter {
         } else if (choice == 2) {
             double kilometers = value * MILES_TO_KM;
             System.out.println(value + " miles = " + kilometers + " kilometers");
+        } else if (choice == 3) {
+            double fahrenheit = (value * 9 / 5) + 32;
+            System.out.println(value + " Celsius = " + fahrenheit + " Fahrenheit");
+        } else if (choice == 4) {
+            double celsius = (value - 32) * 5 / 9;
+            System.out.println(value + " Fahrenheit = " + celsius + " Celsius");
         } else {
             System.out.println("Invalid choice");
         }
 
-        scanner.close(); // changed file
+        scanner.close();
     }
 }
