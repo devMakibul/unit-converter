@@ -26,6 +26,6 @@ public class UnitConverter {
             System.out.println("Invalid choice");
         }
 
-        scanner.close(); // changed
+        scanner.close(); // changed file
     }
 }
